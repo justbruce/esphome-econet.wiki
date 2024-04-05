@@ -4,7 +4,7 @@ Any data point with a value (or value string) has been requested, and had a resp
 
 (Floats with trailing zeros have had those zeros truncated slightly)
 
-|Data Point Symbol| Type| Value| Value String| Data Point Expanded Name|
+|Data Point Symbol| Type| Example Value| Example Value String| Data Point Expanded Name|
 |-----------------|-----|------|-------------|-------------------------|
 |2000TSET    | Float |      "2.0000"| | Year 2000 Time Setting? |
 |A2DCH000 | | | | Analog to Digital Ch 0?|
@@ -109,3 +109,43 @@ Any data point with a value (or value string) has been requested, and had a resp
 |DROPHIHT | Float | "68.7500" | N/A | High Heating Mode switch Upper Limit ?|
 |DROPLOCL | Float | "70.7500" | N/A | Low Cooling Mode switch Upper Limit ?|
 |DROPLOHT | Float | "69.2500" | N/A | Low Heating Mode switch Upper Limit ?|
+|DHUMENAB | | | | Enable Dehumdification Yes/No |
+|DHUMLTIM | Float | "0.0000" | N/A | |
+|DHUM_OCL | | | | Dehumidification Over cooling Amount|
+|DHUM_HYS | Float | "3.0000" | N/A | Dehumidification Hysteresis Amount |
+|DHUMSPOS | Float | "0.0000" | N/A | |
+|DISPUNIT  | | | | Thermostat Displayed Temperature Unit (C/F)|
+|DMDLHOFF | Float | "0.7500" | N/A | |
+|DST_ENAB | Enum Text | "1" | "Yes" | Daylight Savings Time Enable Yes/No|
+|DST_DONE | Enum Text | "0" | "No" | Daylight Savings Time Period Complete Yes/No |
+|DUCTAOFF | Enum Text | "0" | "Weekly" | |
+|DUCTASES | Enum Text | "0" | "Wait" | |
+|DUCTCHCK | Enum Text | "1" | "Yes" | Duct Check Enabled Yes/No |
+|DUCTTIME | Float | "0.0000" | N/A | |
+|ECOSYSTM  | | | | |
+|ECM_CCFM  | | | | |
+|ECM_RRPM  | | | | |
+|ECM_STAT | Float | "0.0000" | N/A | ECM Status?|
+|ECM_WATT | Float | "459.543519" | N/A | ECM Wattage?|
+|EE_WRITE  | | | | |
+|EEWINDEX | Float| "12.0000" | N/A | |
+|EEWRITEB  | | | | |
+|EEWTALLY | Float | "12.0000" | N/A | |
+|EHEATAVG  | | | | |
+|EHEATCMD  | | | | |
+|EHEATCOM  | | | | |
+|EHEATDAY  | | | | |
+|EHEATDES  | | | | |
+|EHSELECT  | | | | |
+|ELEC_AVG  | | | | |
+|ELECCNFG  | | | | |
+|ELEC_DAY  | | | | |
+|ELEC__KW | Float | "0.0000" | N/A | Electric Heat kW ?|
+|ELECHEAT  | | | | |
+|ELECSIZE  | | | | |
+|ELEVATIN | Enum Text | "0" | "US, CN 0-2000"| System Elevation above MSL|
+|ENABLEAK | Enum Text | "0" | "No" | Enable Leak Detection Yes/No ?|
+|ENACSETP | Enum Text | "0" | "No" | Enable AC Setpoint Yes/No ?|
+|ENERGYSC | Enum Text | "0" | "No" | |
+|EOS_TEXT | Text | N/A | "Heat Pump - Heat->Lo Speed" | Equipment Utilization Chain Display Text |
+|EQP_NAME | Text | N/A | "Thermostat" | Equipment Name |
