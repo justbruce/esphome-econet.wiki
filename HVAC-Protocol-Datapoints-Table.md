@@ -4,6 +4,7 @@ Any data point with a value (or value string) has been requested, and had a resp
 
 (Floats with trailing zeros have had those zeros truncated slightly)
 
+
 |Data Point Symbol| Type| Example Value| Example Value String| Data Point Expanded Name|
 |-----------------|-----|------|-------------|-------------------------|
 |2000TSET    | Float |      "2.0000"| | Year 2000 Time Setting? |
@@ -149,3 +150,45 @@ Any data point with a value (or value string) has been requested, and had a resp
 |ENERGYSC | Enum Text | "0" | "No" | |
 |EOS_TEXT | Text | N/A | "Heat Pump - Heat->Lo Speed" | Equipment Utilization Chain Display Text |
 |EQP_NAME | Text | N/A | "Thermostat" | Equipment Name |
+|EXACTUAA | Float | "0.0000" | N/A | |
+|EXACTUAL | Float | "96.0000" | N/A| |
+|EXVSHOFF | Enum Text | "0" | "0" | |
+|EXVSUPEA | Float | "0.0000" | N/A | |
+|F_CMDCFM  | | | | |
+|F_ACTCFM  | | | | |
+|F_MINRPM  | | | | |
+|F_MAXRPM  | | | | |
+|F_ACTRPM  | | | | |
+|F_DFROST | Float | "0.0000" | N/A | |
+|F_HT_ACT | Float | "0.0000" | N/A | |
+|F_HT_CMD | Float | "0.0000" | N/A | |
+|F_STAGE1 | Float | "1775.0000" | N/A | |
+|F_STAGE2 | Float | "1850.0000" | N/A | |
+|FAIRFLOW | Enum Text| "0" | "Comfort" | Furnace Airflow Preset|
+|FAIRHADJ  | | | | |
+|FAIRLADJ  | | | | |
+|FANTIMER | Float | "0.0000" | N/A | |
+|FAN_MODE  | | | | |
+|FAUX1CFG  | | | | |
+|FAUX1LOG  | | | | |
+|FAUX2CFG  | | | | |
+|FAUX2LOG  | | | | |
+|FC_RFIXD | Float | "0.0000" | N/A | |
+|FCHTBLOD | Float | "90.000" | N/A | |
+|FCHTRISE | Float | "0.0000" | N/A | |
+|FDORIENT | Enum Text| "0" | "Upflow" | Furnace Orientation|
+|FILT_CFM | Float | "1015.0000" | N/A | Furnace Rated CFM?|
+|FILT_CHG | Float | "0.0500" | N/A | |
+|FILT_CHK | Enum Text | "1" | "Yes" | Filter Check Enabled Yes/No |
+|FILTHOUR | Float | "9.0000" | N/A | |
+|FILTTYPE | Enum Text | "0" | "Media" | Configured/Installed Filter Type| 
+|FILTUSED | Float | "0.0000" | N/A | |
+|FILT7005 | Float | "300.000" | N/A | |
+|FIRST_DA | Float | "86.000" | N/A | |
+|FIRSTIME  | | | | |
+|FIXED_SP | Float | "0.0000" | N/A | |
+|FLAMESNS | Float | "0.0000" | N/A | |
+|FLASHERA  | | | | |
+|FORCEOVR | Enum Text| "0" | "No" | |
+|FORECAST  | | | | |
+|FRNVERSN  | | | | |
