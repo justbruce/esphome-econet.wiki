@@ -5,8 +5,8 @@ Any data point with a value (or value string) has been requested, and had a resp
 (Floats with trailing zeros have had those zeros truncated slightly)
 
 
-|Data Point Symbol| Type| Example Value| Example Value String| Data Point Expanded Name|
-|-----------------|-----|------|-------------|-------------------------|
+|Data Point Symbol| Type| Example Value| Example Value String| Data Point Expanded Name| Source Type| Source Address(es)| 
+|-----------------|-----|------|-------------|-------------------------|-|-|
 |2000TSET    | Float |      "2.0000"| | Year 2000 Time Setting? |
 |A2DCH000 | | | | Analog to Digital Ch 0?|
 |A2DCH002  | | | | |
@@ -189,6 +189,20 @@ Any data point with a value (or value string) has been requested, and had a resp
 |FIXED_SP | Float | "0.0000" | N/A | |
 |FLAMESNS | Float | "0.0000" | N/A | |
 |FLASHERA  | | | | |
-|FORCEOVR | Enum Text| "0" | "No" | |
-|FORECAST  | | | | |
-|FRNVERSN  | | | | |
+|FORCEOVR | Enum Text| "0" | "No" | | | |
+|FORECAST  | | | | | | |
+|FRNVERSN  | | | | | | |
+|FURNAFUE  | | | | |
+|FURNAL01  | | | | |
+|FURNAL02  | | | | |
+|FURNBLOD  | | | | |
+|FURNCLMP    ENUMTXT     "100"       "or"
+|FURNGFAN  | | | | |
+|FURNLOCA | Enum Text| "0" | "United States" | Furnace (geographical) location| | |
+|FURNOATL | Float | "25.0000" | | | |
+|FURNTYPE | Enum Text | "0" | "2-Stg HW" | Furnace Type | | |
+|GAS_RATE | Float | "1050.0000" | | | |
+|GAS_DALY  | | | | | | |
+|GAS_TYPE | Enum Text | "0" | "Natural Gas" | Econet Thermostat | 0x380 |
+|GAS_USED | Float | "15108.881836" | N/A| | | |
+|HEATPUMP | Enum Text| "1" | "Yes"| Heat Pump in System Yes/No| | |
