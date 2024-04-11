@@ -7,7 +7,7 @@ Any data point with a value (or value string) has been requested, and had a resp
 
 |Data Point Symbol| Type| Example Value| Example Value String| Data Point Expanded Name| Source Type| Source Address(es)| 
 |-----------------|-----|------|-------------|-------------------------|-|-|
-|2000TSET    | Float |      "2.0000"| | Year 2000 Time Setting? |
+|2000TSET    | Float | "2.0000"| | Year 2000 Time Setting? | Econet Thermostat| 0x380|
 |A2DCH000 | | | | Analog to Digital Ch 0?|
 |A2DCH002  | | | | |
 |A2DCH004  | | | | |
@@ -201,8 +201,25 @@ Any data point with a value (or value string) has been requested, and had a resp
 |FURNLOCA | Enum Text| "0" | "United States" | Furnace (geographical) location| | |
 |FURNOATL | Float | "25.0000" | | | |
 |FURNTYPE | Enum Text | "0" | "2-Stg HW" | Furnace Type | | |
-|GAS_RATE | Float | "1050.0000" | | | |
+|GAS_RATE | Float | "1050.0000" | N/A | | Econet Thermostat | 0x380 |
 |GAS_DALY  | | | | | | |
 |GAS_TYPE | Enum Text | "0" | "Natural Gas" | Fuel Type (NG/LP)|Econet Thermostat | 0x380 |
 |GAS_USED | Float | "15108.881836" | N/A| | | |
-|HEATPUMP | Enum Text| "1" | "Yes"| Heat Pump in System Yes/No| | |
+|HEATPUMP | Enum Text| "1" | "Yes"| Heat Pump in System Yes/No| Econet Thermostat| 0x380 |
+|HEATSETP  | | | | | | |
+|HEAT_MAX | Float | "90.0000" | N/A | Max Allowable Heating Temp| Econet Thermostat | 0x380|
+|HEATSAVE | Float | "69.0000" | N/A | | Econet Thermostat | 0x380
+|HEAT_SET | Float | "69.0000" | N/A | | Econet Thermostat | 0x380
+|HEATVACA | Float | "65.0000" | N/A | Vacation Heating Setpoint | Econet Thermostat | 0x380|
+|HFURNACE  | | | | | | |
+|HHSELECT  | | | | | | |
+|HICLTGRL  | | | | | | |
+|HIHTTGRL  | | | | | | |
+|HIGH__SP | Enum Text| "1" | "Yes" | | Econet Thermostat | 0x380 |
+|HRVEXIST  | | | | | | |
+|HRVSCHED  | | | | | | |
+|HRV__SET  | | | | | | |
+|HTCAPAVG | Float | "34.5525" | N/A | | Econet Thermostat | 0x380 |
+|HTCAPDAY | Float | "36.2578" | N/A | | Econet Thermostat | 0x380 | 
+|HTSETDAY | Float | "69.0000" | N/A | | Econet Thermostat | 0x380 |
+|HTRENDTM | Float | "180.0000" | N/A | | Econet Thermostat | 0x380 |
