@@ -203,6 +203,6 @@ Any data point with a value (or value string) has been requested, and had a resp
 |FURNTYPE | Enum Text | "0" | "2-Stg HW" | Furnace Type | | |
 |GAS_RATE | Float | "1050.0000" | | | |
 |GAS_DALY  | | | | | | |
-|GAS_TYPE | Enum Text | "0" | "Natural Gas" | Econet Thermostat | 0x380 |
+|GAS_TYPE | Enum Text | "0" | "Natural Gas" | Fuel Type (NG/LP)|Econet Thermostat | 0x380 |
 |GAS_USED | Float | "15108.881836" | N/A| | | |
 |HEATPUMP | Enum Text| "1" | "Yes"| Heat Pump in System Yes/No| | |
