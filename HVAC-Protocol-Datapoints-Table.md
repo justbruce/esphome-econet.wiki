@@ -223,3 +223,65 @@ Any data point with a value (or value string) has been requested, and had a resp
 |HTCAPDAY | Float | "36.2578" | N/A | | Econet Thermostat | 0x380 | 
 |HTSETDAY | Float | "69.0000" | N/A | | Econet Thermostat | 0x380 |
 |HTRENDTM | Float | "180.0000" | N/A | | Econet Thermostat | 0x380 |
+|HTRENDEN | Enum Text | "1" | "Yes" | | | |
+|HTRENDLV | | | | | | |
+|HUMDCNFG | | | | | | |
+|HUMDCTRL | | | | | | |
+|HUMSMART | | | | | | |
+|HUM_WFAN | | | | | | |
+|HW_CLAMP | Float | "100.000" | N/A | | | |
+|HWELMODF | Float | "0.0000" | N/A | | | |
+|I2CERROR | Float | "183.0000" | N/A | No. of I2C Errors | | |
+|ID__7005 | Float | "0.0000" | N/A | | | | 
+|IDM_OUTP | Float | "0.0000" | N/A | | | |
+|INDOORKW | | | | | | |
+|INDUCERT | Float | "30.0000" | N/A | Inducer Motor Run time?| | |
+|INSTANCE | | | | | | |
+|IRTCMINS | | | | | | |
+|ISTAKEND | Float | "16384.0000" | N/A | | | |
+|ISTAKTOP | Float | "15360.0000" | N/A | | | |
+|KWH_DALY | | | | | | |
+|KWH_LIFE | Float | "5741.9634" | N/A | ODU Lifetime Running Hours  | | |
+|LCDBLPER | Float | "500.0000" | N/A | | | |
+|LCD__PWM | Float | "0.0000" | N/A | | | |
+|LCDLOPWM | Float | "1.0000" | N/A | | | |
+|LEAKTIME | Float | "21600.0000" | N/A | | | |
+|LEAK_CNT | Float | "0.0000" | N/A | | | |
+|LIMITOVR | Enum Text| "0" | "No" | | | |
+|LINEARST | Enum Text| "0" | "Wait" | | | |
+|LINE_OAT | Float | "0.0000" | N/A | | | |
+|LLXCOUNT | Float | "0.0000" | N/A | | | |
+|LLYCOUNT | Float | "0.0000" | N/A | | | |
+|LOCASTAT | | | | | | |
+|LOCLTGRL | | | | | | |
+|LOHTTGRL | Float | "300.0000" | N/A | | | |
+|LRXCOUNT | | | | | | |
+|LRYCOUNT | | | | | | |
+|LXCOUNTS | | | | | | |
+|LYCOUNTS | | | | | | |
+|MAIN_CNT | Float | "4829.0000" | N/A | | | |
+|MAX_7005 | Float | "73.0571" | N/A | | | |
+|MAX__RPM | | | | | | |
+|MID__RPM | | | | | | |
+|MF_TALLY | | | | | | |
+|MIN_7005 | Float | "72.7675" | N/A | | | |
+|MINONTMR | Float | "0.0000" | N/A | | | |
+|MODE_TMR | Float | "0.0000" |  N/A | | | |
+|MODELOCK | | | | | | |
+|MODEOVER | Float | "0.0000" | N/A | | | |
+|MODFCAPD | Float | "10.0000" | N/A | | | |
+|MODFCAPH | Float | "2.0000" | N/A | | | |
+|MODFCAPK | Float | "4.0000" | N/A | | | |
+|MODFCAPP | Float | "0.5000" | N/A | | | |
+|MODFERRC | Float | "2.0000" | N/A | | | |
+|MODFOVRD | Enum Text | "0" | "No" | | | |
+|MODFTEST | Enum Text | "0" | "Off" | | | |
+|MODFTST2 | Enum Text | "0" | "Off" | | | |
+|MODFTIME | Float | "30.0000" | N/A | | | |
+|MODFTIMR | Float | "0.0000" | N/A | | | |
+|MODFIFDT | Float | "0.0000" | N/A | | | |
+|MOT_DATA | Float | "8199.0000" | N/A | | | |
+|MOT_DIFF | Float | "0.5371" | N/A | | | |
+|MOT_ENAB | Enum Text | "1" | "Yes" | | | |
+|MOT_FILT | Float | "8200.3642" | N/A | | | |
+|MOTDETCT | Float | "350.0000" | N/A | | | |
