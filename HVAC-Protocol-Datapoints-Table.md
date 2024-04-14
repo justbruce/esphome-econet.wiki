@@ -310,7 +310,7 @@ Any data point with a value (or value string) has been requested, and had a resp
 |ODU_HCMD | Float | "50.000" | N/A | | | |
 |ODU_CNFG | Enum Text | "1" | "Econet" | | | |
 |ODU_CRIT | Float | "0.0000" | N/A | | | |
-|ODU_DEFR | Float | "1.0000" | N/A | Outdoor Unit Defrost Cycle Running Yes/No| Outdoor Unit | 0x600 |
+|ODU_DEFR | Float | "1.0000" | N/A | Outdoor Unit Defrost Cycle Running Yes/No| Outdoor Unit | 0x400 |
 |ODUTCRIT | Float | "0.0000" | N/A | | | |
 |ODU_HOLD | Enum Text| "0" | ""  | | | |
 |ODU_HPAF | Float | "1045.0000" | N/A | | | |
