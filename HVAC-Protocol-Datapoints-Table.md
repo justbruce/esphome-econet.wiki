@@ -151,10 +151,10 @@ Any data point with a value (or value string) has been requested, and had a resp
 |EOS_TEXT | Text | N/A | "Heat Pump - Heat->Lo Speed" | Equipment Utilization Chain On Screen Text |
 |EQP_NAME | Text | N/A | "Thermostat" | Equipment Name |
 |EXACTUAA | Float | "0.0000" | N/A | |
-|EXACTUAL | Float | "96.0000" | N/A| ODu Expansion Valve Current Position| Outdoor Unit | 0x600 |
+|EXACTUAL | Float | "96.0000" | N/A| ODu Expansion Valve Current Position| Outdoor Unit | 0x400, 0x600 |
 |EXVSHOFF | Enum Text | "0" | "0" | |
 |EXVSUPEA | Float | "0.0000" | N/A | |
-|EXVSUPER | Float | "4.3200 " | N/A | Expansion Valve SuperHeat | Outdoor Unit | 0x600 |
+|EXVSUPER | Float | "4.3200 " | N/A | Expansion Valve SuperHeat | Outdoor Unit | 0x400, 0x600 |
 |F_CMDCFM  | | | | |
 |F_ACTCFM  | | | | |
 |F_MINRPM  | | | | |
@@ -310,7 +310,7 @@ Any data point with a value (or value string) has been requested, and had a resp
 |ODU_HCMD | Float | "50.000" | N/A | | | |
 |ODU_CNFG | Enum Text | "1" | "Econet" | | | |
 |ODU_CRIT | Float | "0.0000" | N/A | | | |
-|ODU_DEFR | Float | "1.0000" | N/A | Outdoor Unit Defrost Cycle Running Yes/No| Outdoor Unit | 0x400 |
+|ODU_DEFR | Float | "1.0000" | N/A | Outdoor Unit Defrost Cycle Running Yes/No| Outdoor Unit | 0x400, 0x600 |
 |ODUTCRIT | Float | "0.0000" | N/A | | | |
 |ODU_HOLD | Enum Text| "0" | ""  | | | |
 |ODU_HPAF | Float | "1045.0000" | N/A | | | |
