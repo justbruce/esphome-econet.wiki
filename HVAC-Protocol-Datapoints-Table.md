@@ -148,7 +148,7 @@ Any data point with a value (or value string) has been requested, and had a resp
 |ENABLEAK | Enum Text | "0" | "No" | Enable Leak Detection Yes/No ?|
 |ENACSETP | Enum Text | "0" | "No" | Enable AC Setpoint Yes/No ?|
 |ENERGYSC | Enum Text | "0" | "No" | |
-|EOS_TEXT | Text | N/A | "Heat Pump - Heat->Lo Speed" | Equipment Utilization Chain Display Text |
+|EOS_TEXT | Text | N/A | "Heat Pump - Heat->Lo Speed" | Equipment Utilization Chain On Screen Text |
 |EQP_NAME | Text | N/A | "Thermostat" | Equipment Name |
 |EXACTUAA | Float | "0.0000" | N/A | |
 |EXACTUAL | Float | "96.0000" | N/A| |
@@ -285,3 +285,41 @@ Any data point with a value (or value string) has been requested, and had a resp
 |MOT_ENAB | Enum Text | "1" | "Yes" | | | |
 |MOT_FILT | Float | "8200.3642" | N/A | | | |
 |MOTDETCT | Float | "350.0000" | N/A | | | |
+|NEXTCLSP | | | | | | |
+|NEXTHTSP | | | | | | |
+|NTC_K3_1 | | | | | | |
+|NTC_K4_1 | | | | | | |
+|NTC_K4_2 | | | | | | |
+|OATSELCT | Enum Text | "1" | "Equipment"| | | |
+|ODAIRADJ | Enum Text | "2" | "High" | | | |
+|ODF_CRIT | | | | | | |
+|ODF_MINR | | | | | | |
+|ODFTCRIT | | | | | | |
+|ODFTMINR | | | | | | |                            
+|ODU22SPD | Enum Text | "0" | "Off" | | | |
+|ODU_2SPD | Enum Text | "0" | "Off" | | | |
+|ODUADDRS | Float | "1024" | N/A | Outdoor Unit Address | Econet Thermostat | 0x380 |
+|ODU_AIRF | Float | "0.0000" | N/A | | | |
+|ODUCCCAP | Float | "0.0000" | N/A | | | |
+|ODUCLAMP | Float | "7000.0000" | N/A | Outdoor Unit RPM Limit | | |
+|ODU_CCMD | Float | "0.0000" | N/A | | | |
+|ODU_COIL | Float | "19.4687" | N/A | | | |
+|ODUCHCAP | Float | "50.000" | N/A | | | |
+|ODUERRST | Float | "0.0000" | N/A | Outdoor Unit Error State ? | | |
+|ODU_HCMD | Float | "50.000" | N/A | | | |
+|ODU_CNFG | Enum Text | "1" | "Econet" | | | |
+|ODU_CRIT | Float | "0.0000" | N/A | | | |
+|ODUTCRIT | Float | "0.0000" | N/A | | | |
+|ODU_HOLD | Enum Text| "0" | ""  | | | |
+|ODU_HPAF | Float | "1045.0000" | N/A | | | |
+|ODU_LOKD | Enum Text | "0" | "No" | | | |
+|ODU_MINR | Float | "0.0000" | N/A | ODU Minimum Run Time | | |
+|ODUTMINR | Float | "0.0000" N/A | | | |
+|ODULCS1C | | | | | | |
+|ODULCS1H | | | | | | |
+|ODULCS2C | | | | | | |
+|ODULCS2H | | | | | | |
+|ODULHS1C | | | | | | |
+|ODULHS1H | | | | | | |
+|ODULHS2C | | | | | | |
+|ODULHS2H | | | | | | |
