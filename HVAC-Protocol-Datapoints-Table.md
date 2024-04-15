@@ -316,7 +316,7 @@ Any data point with a value (or value string) has been requested, and had a resp
 |ODU_HPAF | Float | "1045.0000" | N/A | | | |
 |ODU_LOKD | Enum Text | "0" | "No" | | | |
 |ODU_MINR | Float | "0.0000" | N/A | ODU Minimum Run Time | | |
-|ODUTMINR | Float | "0.0000" N/A | | | |
+|ODUTMINR | Float | "0.0000" | N/A | | | |
 |ODULCS1C | | | | | | |
 |ODULCS1H | | | | | | |
 |ODULCS2C | | | | | | |
@@ -325,3 +325,41 @@ Any data point with a value (or value string) has been requested, and had a resp
 |ODULHS1H | | | | | | |
 |ODULHS2C | | | | | | |
 |ODULHS2H | | | | | | |
+|ODU_LOKD | Enum Text | "0" | "No" | | | |
+|ODUNCTYP | Enum Text | "4" | "AC" | | | |
+|ODUNCSIZ | Float | "3.0000" | N/A | | | |
+|ODUNCSTG | Enum Text | "2" | "2 stage" | | | | 
+|ODU_NABA | Enum Text | "1" | "Yes" | | | | 
+|ODU_OATL | Float | "10.000" | N/A | | | |
+|ODUREADY | Enum Text | "1" | "Yes" | | | |
+|ODU_SIZE | Float | "4.0000" || N/A | | Outdoor Unit | 0x400 |
+|ODU_SNUM | Text | " " | N/A | | | |
+|ODU_STOP | Float | "0.0000" | N/A | | | |
+|ODUSWVER | | | | | | |
+|ODU_TEST | Enum Text | "0" | "Off" | | | |
+|ODUTEST2 | Enum Text | "0" | "Off" | | | |
+|ODU_TIME | Float | "30.0000" | N/A | | | |
+|ODU_TIMR | Float | "14.0000" | N/A | | | |
+|ODU_TYPE | Float | "1.0000" | N/A | | Outdoor Unit | 0x400 |
+|ODUVSADH | Float | "-535.0000" | N/A | | | |
+|ODUVSADL | Float | "0.0000" | N/A | | | |
+|ODUVSOUT | Float | "2708.9185" | N/A | | | |
+|ODMHCAIR | Float | "1578.5000" | N/A | | | |
+|ODMHHAIR | Float | "1578.5000" | N/A | | | |
+|ODMLHAIR | Float | "990.0000" | N/A | | | |
+|ODMLCAIR | Float | "990.0000" | N/A | | | |
+|OPEN__SP | Float | "0.0000" | N/A | | | |
+|PERSISTE | | | | | | |
+|PERSISTS | | | | | | |
+|PERSTNUM | Float | "0.000" | N/A | | | |
+|PIXELS_X | Float | "34.000" | N/A | | | |
+|PIXELS_Y | Float | "7.0000" | N/A | | | |
+|POINTNUM | Float | "921.0000" | N/A | | | |
+|POINTSTR | Float | "0.0000" | N/A | | | |
+|PRGM_CRC | | | | | | |
+|PRGM_END | | | | | | |
+|PRGMSTRT | | | | | | |
+|PRODDESC | Text | "Econet Smart Thermostat"| N/A | | | |
+|PRODLOCA | Text | " " | N/A | | | |
+|PRODMODN | | | | | | |
+|PRODSERN | | | | | | |
