@@ -363,3 +363,44 @@ Any data point with a value (or value string) has been requested, and had a resp
 |PRODLOCA | Text | " " | N/A | | | |
 |PRODMODN | | | | | | |
 |PRODSERN | | | | | | |
+|RAWT7005 | Float | "72.8834" | N/A | | | |
+|REAIRFLT | Enum Text | "0" | "disabled"| | | |   
+|REFRIGLK | Enum Text | "0" | "No" | | | |
+|REHUMPAD | | | | | | |    
+|RELHOFFS | | | | | | |
+|RELH_OUT | Float | "0.0000" | N/A | | | |
+|RELH_ODU | Float | "224.0000" | N/A | | | |
+|REMOTAVG | Float | "200.0000" | N/A | | | |
+|REUVLITE | | | | | | |
+|REVVALVE | Enum Text | "0" | "B Type"| Reversing Valve Type (B/O) | | | 
+|RGBBBACK | Float | "0.0000" | N/A | | | |
+|RGBGBACK | Float | "0.0000" | N/A | | | |
+|RGBRBACK | Float | "0.0000" | N/A | | | | 
+|RH__CODE | Float | "0.0000" | N/A | | | |
+|ROOMSNSE | Enum Text | "0" | "Internal" | | | | 
+|RRAIRFLT | Float | "0.0000" | N/A | | | |
+|RRHUMPAD | | | | | | |
+|RRSERCAL | Float | "0.0000" | N/A | | | |
+|RRUVLITE | | | | | | |
+|RXCOUNTS | Float | "0.0000" | N/A | | | |
+|SAMPCFM0 | | | | | | |
+|SAMPCFM1 | | | | | | |
+|SAMPCFM2 | | | | | | |
+|SAMPCFM3 | | | | | | |
+|SAMPCFM4 | | | | | | |
+|SAMPCFM5 | | | | | | |
+|SAMPCFM6 | | | | | | |
+|SAMPCFM7 | | | | | | |
+|SAMPCFM8 | | | | | | |
+|SAMPCFM9 | | | | | | |
+|SAMPLCLR | | | | | | |
+|SAMP_SP0 | | | | | | |
+|SAMP_SP1 | | | | | | |
+|SAMP_SP2 | | | | | | |
+|SAMP_SP3 | | | | | | |
+|SAMP_SP4 | | | | | | |
+|SAMP_SP5 | | | | | | |
+|SAMP_SP6 | | | | | | |
+|SAMP_SP7 | | | | | | |
+|SAMP_SP8 | | | | | | |
+|SAMP_SP9 | | | | | | |
