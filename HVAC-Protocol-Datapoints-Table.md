@@ -404,3 +404,38 @@ Any data point with a value (or value string) has been requested, and had a resp
 |SAMP_SP7 | | | | | | |
 |SAMP_SP8 | | | | | | |
 |SAMP_SP9 | | | | | | |
+|SCHEDULE | Enum Text | "0" | "No" | | | | 
+|SCHEDULS | | | | | | |
+|SCI6_BUS  Float | "0.0000" | N/A | | | |
+|SCRNLOCK | | | | | | |
+|SCRNTIMR | Float | "5659.0000" | N/A | | | |
+|SCHEDOVF | | | | | | |
+|SCHEDOVC | | | | | | |
+|SCHEDOVH | | | | | | |
+|SERIAL_N | | | | | | |
+|SHUTDOWN | | | | | | |
+|SPEEDCMD | Float | "1800.0000" | N/A | | | |
+|SPEED_DG | Float | "20.0000" | N/A | | | |
+|SPEED_IG | Float | "0.5000" | N/A | | | |
+|SPEED_HG | Float | "2.0000" | N/A | | | |
+|SPEED_KG | Float | "180.000" | N/A | | | |
+|SPEED_PG | Float | "0.5000" | N/A | | | |
+|SP_AVAIL | | | | | | |
+|SP_CALC | Float |  "0.0000" | N/A | | | | 
+|SPT__AVG | Float | "69.000" | N/A | | | |
+|SPT__DAY | Float | "68.7916" | N/A | | | |
+|SRMINUTE | Float | "214.0000" | N/A | | | |   
+|SR_STATE | Float | "0.0000" | N/A | | | |
+|SRVR_URL | Text | N/A | " " | | | |
+|STAT_FAN | | | | | | |
+|STAT_INS | Float | "0.0000" | N/A | | | |
+|STATHEAT | Enum text | "0" | "Both" | | | | 
+|STATIC01 | Float | "0.0000" | N/A | | | |
+|STATIC02 | Float | "0.0000" | N/A | | | |
+|STATMODE | | | | | | |
+|STATNFAN | | | | | | |
+|STOPCOMM | | | | | | |
+|STOPWIFI | | | | | | |
+|SUCTTIME | Float | "120.0000" | N/A | | | |
+|SW_VERSN | | | | | | |
+|SYSLEARN | | | | | | |
