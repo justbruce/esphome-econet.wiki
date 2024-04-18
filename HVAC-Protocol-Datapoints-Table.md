@@ -439,3 +439,40 @@ Any data point with a value (or value string) has been requested, and had a resp
 |SUCTTIME | Float | "120.0000" | N/A | | | |
 |SW_VERSN | | | | | | |
 |SYSLEARN | | | | | | |
+|T1T2OFFS | | | | | | |
+|T2_NOAVE | | | | | | |
+|T2__SAVE | | | | | | |
+|T4_NOAVE | | | | | | |
+|T6_NOAVE | | | | | | |
+|TCAPREGS | | | | | | |
+|TCAP_SDA | | | | | | |
+|TCONSTNT | Float | "1880.0000" | N/A | | | |
+|TEST_SPC | Float | "1.591390" | N/A | | | |
+|TEST_SPR | Float | "1.591390" | N/A | | | |
+|TEMPCODE | Float | "0.0000" | N/A | | | |
+|TEMPOFFS | | | | | | |
+|TEMPTIMR | Float | "30000.0000" | N/A | | | 0x380 |
+|TEMPYPOS | Float | "136.0000" | N/A | | | |
+|TEMP_AVE | Float | "3072.0000" | N/A | | | |
+|TEMP_LAT | Float | "0.0000" | N/A | | | |
+|TEMP_RAT | Float | "0.0000" | N/A | | | |
+|TEMP_SMD | Float | "3.400" | N/A | | | |
+|TEMP_WIT | Float | "0.0000" | N/A | | | |
+|TESTSCRN | Float | "0.0000" | N/A | | | |
+|TEXPTIME | Float | "1800.0000" | N/A | | | |
+|TOUCHCNT | Float | "309.0000" | N/A | | | |
+|TRIPHICL | Float | "72.0000" | N/A | | | |
+|TRIPLOCL | | | | | | |
+|TRIPHIHT | | | | | | |
+|TRIPLOHT | | | | | | |
+|T_OFF_K1 | | | | | | |
+|T_OFF_K2 | | | | | | |
+|T_OFF_K3 | | | | | | |
+|T_RUNING | Float | "-3.892509" | N/A | | | |
+|T_SECOND | Float | "1880.0000" | N/A | | | |
+|ULXCOUNT | | | | | | |
+|ULYCOUNT | | | | | | |
+|URXCOUNT | | | | | | |
+|URYCOUNT | | | | | | |
+|UTIL_CFG | | | | | | |
+|UYCOUNTS | | | | | | |
