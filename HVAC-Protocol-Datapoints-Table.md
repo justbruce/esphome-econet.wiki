@@ -476,3 +476,127 @@ Any data point with a value (or value string) has been requested, and had a resp
 |URYCOUNT | | | | | | |
 |UTIL_CFG | | | | | | |
 |UYCOUNTS | | | | | | |
+|VACAEMON | Float | "2.0000" | N/A | | | |
+|VACAENAB | | | | | | |
+|VACA_FAN | | | | | | |
+|VACANETB | Enum Text| "1" | "Yes"  | | | | 
+|VACASMON | Float | "2.0000" | N/A | | | |
+|VSODUCAP | Float | "53.0000" | N/A | | | |
+|WEATHER | Enum Text | "9" | "Cloudy Night"  | | | | 
+|WEATH_BS | | | | Weather Byte-stream| | |
+|WIFIINST | | | | | | |
+|WIFIWLAN | Float | "1.0000" | N/A | | | 0x380 |
+|WIRELESS | Enum Text | "1" | "Yes" | | | 0x380 |
+|WLSTATUS | | | | | | |
+|WM_SETUP | Enum Text | "1" | "1 -state" | | | 0x380 |
+|WX_RCVD | Float | "65535.0000" | N/A | | | |
+|W1_SPTTG | Float | "0.0000" | N/A | | | |
+|W2_SPTTG | | | | | | |
+|X1COUNTS | | | | | | |
+|X2COUNTS | | | | | | |
+|X_COUNTS | | | | | | |
+|Y1COUNTS | | | | | | |
+|Y1_SPTTG | | | | | | |
+|Y2COUNTS | | | | | | |
+|Y2_SPTTG | | | | | | |
+|Y_COUNTS | | | | | | |
+|Z1HERROR | | | | | | |
+|Z1__NAME | | | | | | |
+|Z1_NOISE | | | | | | |
+|Z2CERROR | | | | | | |
+|Z2CFMDSP | | | | | | |
+|Z2DEMAND | | | | | | |
+|Z2HERROR | | | | | | |
+|Z2__NAME | | | | | | |
+|Z2_NOISE | | | | | | |
+|Z3CERROR | | | | | | |
+|Z3CFMDSP | | | | | | |
+|Z3DEMAND | | | | | | |
+|Z3__NAME | | | | | | |
+|Z3_NOISE | | | | | | |
+|Z4CERROR | | | | | | |
+|Z4CFMDSP | | | | | | |
+|Z4DEMAND | | | | | | |
+|Z4HERROR | | | | | | |
+|Z4__NAME | | | | | | |
+|Z4_NOISE | | | | | | |
+|Z5CERROR | | | | | | |
+|Z5CFMDSP | | | | | | |
+|Z5DEMAND | | | | | | |
+|Z5HERROR | | | | | | |
+|Z5__NAME | | | | | | |
+|Z5_NOISE | | | | | | |
+|Z6CERROR | | | | | | |
+|Z6CFMDSP | | | | | | |
+|Z6DEMAND | | | | | | |
+|Z6HERROR | | | | | | |
+|Z6__NAME | | | | | | |
+|Z6_NOISE | | | | | | |
+|Z_BYPASS | | | | | | |
+|ZHUM_AVG | | | | | | |
+|ZN_ALARM | | | | | | |
+|ZON1ENAB | | | | | | |
+|ZON1HEAT | | | | | | |
+|ZON1HUMD | | | | | | |
+|ZON1_LIN | | | | | | |
+|ZON1L_SP | | | | | | |
+|ZON1SIZE | | | | | | |
+|ZON1_SPT | | | | | | |
+|ZON2COOL | | | | | | |
+|ZON2ENAB | | | | | | |
+|ZON2HEAT | | | | | | |
+|ZON2HUMD | | | | | | |
+|ZON2_LIN | | | | | | |
+|ZON2L_SP | | | | | | |
+|ZON2SIZE | | | | | | |
+|ZON2_SPT | | | | | | |
+|ZON3COOL | | | | | | |
+|ZON3ENAB | | | | | | |
+|ZON3HEAT | | | | | | |
+|ZON3HUMD | | | | | | |
+|ZON3_LIN | | | | | | |
+|ZON3L_SP | | | | | | |
+|ZON3SIZE | | | | | | |
+|ZON3_SPT | | | | | | |
+|ZON4COOL | | | | | | |
+|ZON4ENAB | | | | | | |
+|ZON4HEAT | | | | | | |
+|ZON4HUMD | | | | | | |
+|ZON4_LIN | | | | | | |
+|ZON4L_SP | | | | | | |
+|ZON4SIZE | | | | | | |
+|ZON4_SPT | | | | | | |
+|ZON5COOL | | | | | | |
+|ZON5ENAB | | | | | | |
+|ZON5HEAT | | | | | | |
+|ZON5HUMD | | | | | | |
+|ZON5_LIN | | | | | | |
+|ZON5L_SP | | | | | | |
+|ZON5SIZE | | | | | | |
+|ZON5_SPT | | | | | | |
+|ZON6COOL | | | | | | |
+|ZON6ENAB | | | | | | |
+|ZON6HEAT | | | | | | |
+|ZON6HUMD | | | | | | |
+|ZON6_LIN | | | | | | |
+|ZON6L_SP | | | | | | |
+|ZON6SIZE | | | | | | |
+|ZON6_SPT | | | | | | |
+|ZONE1MOD | | | | | | |
+|ZONE1_SN | | | | | | |
+|ZONE1_SP | | | | | | |
+|ZONE1_SW | | | | | | |
+|ZONE2MOD | | | | | | |
+|ZONE2_SN | | | | | | |
+|ZONE2_SP | | | | | | |
+|ZONE2_SW | | | | | | |
+|ZONE3_SP | | | | | | |
+|ZONE4_SP | | | | | | |
+|ZONE5_SP | | | | | | |
+|ZONE6_SP | | | | | | |
+|ZONE_ALL | | | | | | |
+|ZONECHCK | | | | | | |
+|ZONEENAB | | | | | | |
+|ZONE_ERR | | | | | | |
+|ZONESEND | | | | | | |
+|ZSCHEDUL | | | | | | |
