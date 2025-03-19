@@ -200,7 +200,7 @@ Any data point with a value (or value string) has been requested, and had a resp
 |FURNCLMP    ENUMTXT     "100"       "or"
 |FURNGFAN  | | | | |
 |FURNLOCA | Enum Text| "0" | "United States" | Furnace (geographical) location| | |
-|FURNOATL | Float | "25.0000" | |Furnace Outdoor Temp Probe Reading (If equipped) | |
+|FURNOATL | Float | "25.0000" | |Furnace Outdoor Air Temperature Lockout Value| | |
 |FURNTYPE | Enum Text | "0" | "2-Stg HW" | Furnace Type | | |
 |GAS_RATE | Float | "1050.0000" | N/A | | Econet Thermostat | 0x380 |
 |GAS_DALY  | | | | | | |
