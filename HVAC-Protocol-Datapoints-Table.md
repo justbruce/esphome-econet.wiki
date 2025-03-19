@@ -304,11 +304,11 @@ Any data point with a value (or value string) has been requested, and had a resp
 |ODUCCCAP | Float | "0.0000" | N/A | | | |
 |ODUCLAMP | Float | "7000.0000" | N/A | Outdoor Unit RPM Limit | | |
 |ODU_CCMD | Float | "0.0000" | N/A | | | |
-|ODU_COIL | Float | "19.4687" | N/A | | | |
+|ODU_COIL | Float | "19.4687" | N/A | Outdoor Unit Coil Temperature| | |
 |ODUCHCAP | Float | "50.000" | N/A | | | |
 |ODUERRST | Float | "0.0000" | N/A | Outdoor Unit Error State ? | | |
 |ODU_HCMD | Float | "50.000" | N/A | | | |
-|ODU_CNFG | Enum Text | "1" | "Econet" | | | |
+|ODU_CNFG | Enum Text | "1" | "Econet" | Outdoor Unit Econet/Non-Communicating | | |
 |ODU_CRIT | Float | "0.0000" | N/A | | | |
 |ODU_DEFR | Float | "1.0000" | N/A | Outdoor Unit Defrost Cycle Running Yes/No| Outdoor Unit | 0x400, 0x600 |
 |ODUTCRIT | Float | "0.0000" | N/A | | | |
@@ -330,9 +330,9 @@ Any data point with a value (or value string) has been requested, and had a resp
 |ODUNCSIZ | Float | "3.0000" | N/A | | | |
 |ODUNCSTG | Enum Text | "2" | "2 stage" | | | | 
 |ODU_NABA | Enum Text | "1" | "Yes" | | | | 
-|ODU_OATL | Float | "10.000" | N/A | | | |
+|ODU_OATL | Float | "10.000" | N/A | ODU Outside Air Temperature Lockout Value| | |
 |ODUREADY | Enum Text | "1" | "Yes" | | | |
-|ODU_SIZE | Float | "4.0000" || N/A | | Outdoor Unit | 0x400 |
+|ODU_SIZE | Float | "4.0000" || N/A | Outdoor Unit Size [in Tons] | Outdoor Unit | 0x400 |
 |ODU_SNUM | Text | " " | N/A | | | |
 |ODU_STOP | Float | "0.0000" | N/A | | | |
 |ODUSWVER | | | | | | |
