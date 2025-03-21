@@ -3,5 +3,5 @@ Some Machinery within the Econet System have components or sensors that are fact
 |Item Description| Machine Type| Datapoint| Default Value (if known)|
 |-|-|-|-|
 |Supply Air Temperature Probe| Furnace| FURNSTMP| |
-|Outdoor Air Temperature Probe| Furnace| None| -40F |
+|Outdoor Air Temperature Probe| Furnace| None| 6514F |
 |Crankcase Heater| ODU (Heat Pump)| TEMP_CPT| -40F|
